@@ -35,7 +35,7 @@
 
   <header>
     <h1><span class="brand">Axial Bolt</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-09-22 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-11-13 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -50,14 +50,16 @@
     <li>本アプリは利用者の個人情報を収集しません。</li>
     <li>次回起動時に作業内容を復元する目的でのみ、次の設定が利用者のデバイス内（<code>%APPDATA%\AxialBolt\settings.json</code>）へローカル保存されます。
       <ul>
-        <li>表示言語、同意した免責事項の版</li>
+        <li>表示言語、テーマ、同意した免責事項の版</li>
         <li>規格系と、規格系ごとのねじ・強度区分・表示単位</li>
-        <li>摩擦条件とトルク係数、計算の向き、入力値</li>
-        <li>レンチ・めねじの条件、締付トルク表の目標締付率</li>
+        <li>摩擦条件とトルク係数、判定の基準、計算の向き、入力値</li>
+        <li>レンチ・めねじ・座面・ナット回転法の条件、締付トルク表の目標締付率</li>
+        <li>計算書の表題（件名・図番・担当。利用者が入れた場合のみ）</li>
         <li>計算根拠の表示状態、ウィンドウの位置と大きさ</li>
       </ul>
     </li>
-    <li>利用者が同じ場所に摩擦条件のファイル（<code>friction.user.json</code>）を置いた場合、本アプリはそれを読み込みます。</li>
+    <li>利用者が設定画面で登録した摩擦条件は、同じ場所のファイル（<code>friction.user.json</code>）に保存されます。</li>
+    <li>利用者が「条件ファイルに保存」を選んだときは、いまの計算条件（上の設定のうち計算に関わるものと計算書の表題）を、利用者が指定した場所のファイル（<code>.axbolt</code>）に保存します。</li>
     <li>これらのファイルは利用者のデバイスから外部へ送信されることはなく、開発者がアクセスすることもできません。</li>
   </ul>
 
@@ -65,13 +67,13 @@
   <p>上記のローカル保存データは、本アプリの機能（入力内容・表示設定の復元）を提供する目的にのみ使用します。それ以外の目的では使用しません。</p>
 
   <h3>3. ネットワーク・オンラインサービス</h3>
-  <p>本アプリは完全にオフラインで動作します。インターネット接続を行わず、テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。</p>
+  <p>本アプリは完全にオフラインで動作します。インターネット接続を行わず、テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。メニューの［Axial シリーズのアプリ］から姉妹アプリを選んだときは、そのアプリの Microsoft Store のページを Microsoft Store アプリ（開けないときは既定のブラウザー）で開きます。ページのアドレスには、本アプリから開いたことを示す目印（cid=boltapp）が付き、開発者は Microsoft の集計でその回数だけを知ることができます（個人を特定する情報は含まれません）。メニューの［G-Works のサイト］を選んだときは、開発者の製品サイト（https://gworks-site.g-works-902.workers.dev/）を既定のブラウザーで開きます。本アプリからそのサイトへ情報を送ることはありません。メニューの［ストアでレビューを書く］は、本アプリの Microsoft Store のレビュー画面を開くだけです。これらはいずれも利用者が選んだときにだけ開き、起動時に自動で開くことはありません。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
 
   <h3>5. 書き出し機能について</h3>
-  <p>結果・計算根拠・比較表・締付トルク表のクリップボードへのコピー、および締付トルク表の CSV 保存は、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所です。本アプリが外部へ送信することはありません。</p>
+  <p>結果・計算根拠・比較表・締付トルク表のクリップボードへのコピー、計算書などの画像（PNG）保存と印刷、締付トルク表の CSV 保存、摩擦条件と条件ファイルの書き出しは、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所（または利用者が選んだプリンター）です。本アプリが外部へ送信することはありません。</p>
 
   <h3>6. データの保存期間と削除</h3>
   <p>ローカルの保存ファイルは、本アプリの利用により上書きされるか、利用者が削除するまで保存されます。本アプリをアンインストールし、<code>%APPDATA%\AxialBolt</code> を削除すれば、保存データはすべて消去されます。</p>
@@ -103,14 +105,16 @@
     <li>The App does not collect any personal information.</li>
     <li>The following settings are stored locally on your device (<code>%APPDATA%\AxialBolt\settings.json</code>) solely to restore your work the next time you open the App:
       <ul>
-        <li>Display language and the version of the disclaimer you agreed to</li>
+        <li>Display language, theme, and the version of the disclaimer you agreed to</li>
         <li>Standard system, and the thread, property class and display units for each system</li>
-        <li>Friction condition and torque coefficient, solve direction and input values</li>
-        <li>Wrench and internal-thread conditions, and the target ratio of the torque table</li>
+        <li>Friction condition and torque coefficient, judgement criteria, solve direction and input values</li>
+        <li>Wrench, internal-thread, bearing and turn-of-nut conditions, and the target ratio of the torque table</li>
+        <li>The sheet title (title, drawing number, prepared by — only if you enter them)</li>
         <li>Whether the calculation basis is expanded, and the window position and size</li>
       </ul>
     </li>
-    <li>If you place a friction file (<code>friction.user.json</code>) in the same folder, the App reads it.</li>
+    <li>Friction conditions you register in Settings are stored in a file in the same folder (<code>friction.user.json</code>).</li>
+    <li>When you choose “Save condition file”, the App saves the current calculation conditions (the calculation-related settings above and the sheet title) to a file (<code>.axbolt</code>) in the location you choose.</li>
     <li>These files never leave your device, and the developer cannot access them.</li>
   </ul>
 
@@ -118,13 +122,13 @@
   <p>The locally stored data is used only to provide the App's functionality (restoring your inputs and display settings). It is not used for any other purpose.</p>
 
   <h3>3. Network and online services</h3>
-  <p>The App runs fully offline. It makes no internet connections and contains no telemetry, analytics, advertising, tracking, or user accounts.</p>
+  <p>The App runs fully offline. It makes no internet connections and contains no telemetry, analytics, advertising, tracking, or user accounts. When you choose a sister app under [Axial series apps] in the menu, the App opens that app's Microsoft Store page in the Microsoft Store app (or in your default browser if the Store app cannot be opened). The page address carries a tag showing that it was opened from the App (cid=boltapp), so the developer can see in Microsoft's statistics how many times this happened, and nothing that identifies you. When you choose [G-Works website] in the menu, the App opens the developer's product website (https://gworks-site.g-works-902.workers.dev/) in your default browser; the App sends no information to it. [Write a review in Microsoft Store] only opens the App's review page in Microsoft Store. These open only when you choose them, never automatically at startup.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App collects no data, it does not sell, share, or disclose any data to third parties.</p>
 
   <h3>5. Export features</h3>
-  <p>Copying the result, calculation basis, comparison or torque table to the clipboard, and saving the torque table as CSV, run only when you explicitly request them, and write only to the location you choose. The App does not transmit anything externally.</p>
+  <p>Copying the result, calculation basis, comparison or torque table to the clipboard, saving sheets as images (PNG) and printing them, saving the torque table as CSV, and exporting friction conditions and condition files run only when you explicitly request them, and write only to the location (or printer) you choose. The App does not transmit anything externally.</p>
 
   <h3>6. Retention and deletion</h3>
   <p>Local files remain until overwritten by your use of the App or deleted by you. Uninstalling the App and deleting <code>%APPDATA%\AxialBolt</code> removes all stored data.</p>
